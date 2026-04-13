@@ -104,6 +104,6 @@ r2score = r2_score(y_test , predictions)
 
 print('------- MODEL SCORE --------')
 
-print(f"mean absolute error is  : {mae * 100}")
+print(f"mean absolute error is  : {mae * 10000}")
 
 print(f"R2 score is : {r2score * 100}")
